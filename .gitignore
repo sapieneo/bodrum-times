@@ -1,0 +1,10 @@
+# Local dependencies and environment-specific configuration
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Runtime logs and operating-system metadata
+*.log
+.DS_Store
+Thumbs.db
