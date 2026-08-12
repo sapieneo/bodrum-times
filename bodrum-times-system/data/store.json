@@ -1,0 +1,16 @@
+{
+  "config": {
+    "adminKey": "change-me-before-production",
+    "timezone": "Europe/Istanbul",
+    "schedule": { "startTime": "07:30", "cycleMinutes": 180, "dailyCandidateLimit": 40, "enabled": false },
+    "publishMode": "approval",
+    "philosophy": "BODRUM TIMES; Bodrum ve Muğla'yı doğrudan ilgilendiren, kamu yararı taşıyan, doğrulanabilir ve yerel etkisi yüksek içerikleri seçer. Öncelik sırası: acil güvenlik ve afet bilgileri; resmi duyurular; ulaşım, su, sağlık, eğitim ve çevre; kültür-sanat ve etkinlikler; yerel ekonomi ve turizm. Kaynak açıkça gösterilir. Tek kaynağa dayanan iddialı içerikler doğrulama veya insan editör onayı olmadan yayımlanmaz. Ayrımcı, sansasyonel, kişilik haklarını zedeleyen, doğrulanamayan veya reklama gizlenmiş içerikler reddedilir.",
+    "sources": [
+      { "id": "bodrum-burs", "name": "Bodrum Belediyesi · Burs desteği", "url": "https://www.bodrum.bel.tr/haber.php?id=10476%2FBODRUM_BELEDIYESINDEN_OGRENCILERE_BURS_DESTEGI", "type": "official", "discoveryMode": "article", "active": true, "health": { "state": "unknown", "lastSuccessAt": null, "failures": 0 } },
+      { "id": "bodrum-atik", "name": "Bodrum Belediyesi · Atık yönetimi", "url": "https://www.bodrum.bel.tr/haber.php?id=10445%2FBODRUM_BELEDIYESINDEN_106_TONU_ASAN_ATIK_YONETIMI", "type": "official", "discoveryMode": "article", "active": true, "health": { "state": "unknown", "lastSuccessAt": null, "failures": 0 } },
+      { "id": "bodrum-enerji", "name": "Bodrum Belediyesi · Temiz enerji", "url": "https://www.bodrum.bel.tr/haber.php?id=10439%2FBODRUM_BELEDIYESI_GUNESTEN_106_BIN_500_KWH_TEMIZ_ENERJI_URETTI", "type": "official", "discoveryMode": "article", "active": true, "health": { "state": "unknown", "lastSuccessAt": null, "failures": 0 } }
+    ]
+  },
+  "articles": [],
+  "runs": []
+}
